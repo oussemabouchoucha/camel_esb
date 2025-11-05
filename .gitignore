@@ -1,0 +1,4 @@
+# ignore camel esb files
+/camel-esb/
+# ignore .vscode settings
+.vscode/
